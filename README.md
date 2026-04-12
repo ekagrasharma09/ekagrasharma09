@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 I am currently pursuing my B.Tech from PIET, Jaipur. I am in my second year, and my branch is CSE (Artificial Intelligence). I have prior experience in coding and am still learning to build a better future.
 
 

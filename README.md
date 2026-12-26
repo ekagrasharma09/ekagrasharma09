@@ -1,6 +1,6 @@
 
 
-\<div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Ekagra Sharma
 
@@ -8,10 +8,10 @@
 
 *Building, learning, and exploring technology one project at a time.*
 
-\
 
 
-\</div>
+
+</div>
 
 ---
 
@@ -36,33 +36,33 @@ I enjoy programming, experimenting with new technologies, and developing project
 
 
 
-\
+
 
 
 ### Frontend Development
 
 
 
-\
+
 
 
 ### Backend & Database
 
 
 
-\
+
 
 
 ### Cloud & Development Tools
 
 
-\
+
 
 
 ### Game Development & Graphics
 
-Inexperienced
-\
+Looking for work and learning skills.
+
 
 
 ---
@@ -82,7 +82,7 @@ Inexperienced
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
 
 
@@ -90,36 +90,36 @@ Inexperienced
 
 
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
 
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+<div align="center">
 
 
-\
 
 
-\</div>
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 
 
 *Thanks for visiting my profile!*
 
-\</div>
+</div>

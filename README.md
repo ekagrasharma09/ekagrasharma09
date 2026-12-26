@@ -80,15 +80,16 @@ I enjoy programming, experimenting with new technologies, and developing project
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=ekagrasharma09&theme=tokyonight&hide_border=true&show_icons=true" width="49%" />
 
+<img src="https://nirzak-streak-stats.vercel.app/?user=ekagrasharma09&theme=tokyonight&hide_border=true" width="49%" />
 
-
-
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekagrasharma09&theme=tokyonight&hide_border=true&layout=compact" width="49%" />
 
 </div>
 
@@ -98,7 +99,7 @@ I enjoy programming, experimenting with new technologies, and developing project
 
 <div align="center">
 
-
+<img src="https://github-profile-trophy.vercel.app/?username=ekagrasharma09&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="90%" />
 
 </div>
 
@@ -108,9 +109,17 @@ I enjoy programming, experimenting with new technologies, and developing project
 
 <div align="center">
 
+<a href="https://instagram.com/exros.sh">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
+<a href="https://linkedin.com/in/ekagra-sharma-773895302">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-
+<a href="https://x.com/exros.sh">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
 
 </div>
 
@@ -118,8 +127,8 @@ I enjoy programming, experimenting with new technologies, and developing project
 
 <div align="center">
 
+<img src="https://visitcount.itsvg.in/api?id=ekagrasharma09&icon=3&color=6" />
 
-
-*Thanks for visiting my profile!*
+**Thanks for visiting my profile!**
 
 </div>
